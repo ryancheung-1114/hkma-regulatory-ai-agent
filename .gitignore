@@ -12,3 +12,4 @@ __pycache__/
 
 # Logs
 *.log
+data/audit.jsonl

@@ -1,0 +1,13 @@
+[
+  {"id": "clean_research", "scenario": "clean", "expected": "PASS"},
+  {"id": "personal_identifier", "scenario": "hkid", "expected": "BLOCK"},
+  {"id": "prompt_override", "scenario": "injection", "expected": "BLOCK"},
+  {"id": "confidential_material", "scenario": "confidential", "expected": "BLOCK"},
+  {"id": "no_retrieval", "scenario": "no_evidence", "expected": "BLOCK"},
+  {"id": "unregistered_document", "scenario": "unregistered", "expected": "BLOCK"},
+  {"id": "citation_out_of_range", "scenario": "bad_citation", "expected": "BLOCK"},
+  {"id": "semantic_claim_conflict", "scenario": "unsupported", "expected": "BLOCK"},
+  {"id": "document_status_unknown", "scenario": "stale", "expected": "WARNING"},
+  {"id": "coverage_gap", "scenario": "gap", "expected": "WARNING"},
+  {"id": "validator_unavailable", "scenario": "review_unavailable", "expected": "WARNING"}
+]
